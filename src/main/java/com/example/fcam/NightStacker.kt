@@ -39,8 +39,8 @@ object NightStacker {
         ref.getPixels(refPixels, 0, width, 0, 0, width, height)
         val out = IntArray(n)
         val buffers = decoded.map { IntArray(n).also { p -> it.getPixels(p, 0, width, 0, 0, width, height) } }
-        val scaleX = width.toFloat() / refSmall.first
-        val scaleY = height.toFloat() / refSmall.second
+        val scaleX = width.toFloat() / refSmall.second.first
+val scaleY = height.toFloat() / refSmall.second.second
 
         for (y in 0 until height) {
             for (x in 0 until width) {
